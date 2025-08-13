@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Documents/">
+    <File Path="LICENSE" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="RegexRichTextBox\RegexRichTextBox.csproj" Type="Classic C#" />
+</Solution>

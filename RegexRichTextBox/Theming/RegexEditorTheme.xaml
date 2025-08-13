@@ -1,0 +1,48 @@
+﻿<!-- Default theme for the Regex editor -->
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:theming="clr-namespace:System.Windows.Controls.Theming">
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ForegroundLetter}" Color="#2F4F4F"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ForegroundDigit}" Color="#008B8B"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ForegroundWhitespace}" Color="#696969"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ForegroundEscape}" Color="#C71585"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ForegroundAnchor}" Color="#FF4500"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ForegroundAlternation}" Color="#FF8C00"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ForegroundQuantifier}" Color="#4682B4"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ForegroundGroupOpen}" Color="#3CB371"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ForegroundGroupClose}" Color="#3CB371"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ForegroundGroupSpec}" Color="#2E8B57"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ForegroundClassOpen}" Color="#8B4513"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ForegroundClassClose}" Color="#8B4513"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ForegroundClassNegate}" Color="#D2691E"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ForegroundRangeDash}" Color="#D2691E"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ForegroundDot}" Color="#8B008B"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ForegroundSpecial}" Color="#808080"/>
+
+  <!-- Parentheses level cycle (0..5) -->
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ParenLevel0}" Color="#2979FF"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ParenLevel1}" Color="#00BFA5"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ParenLevel2}" Color="#FF7043"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ParenLevel3}" Color="#AB47BC"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ParenLevel4}" Color="#7CB342"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ParenLevel5}" Color="#EC407A"/>
+
+  <!-- CharClass level cycle (0..5) -->
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ClassLevel0}" Color="#1565C0"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ClassLevel1}" Color="#00897B"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ClassLevel2}" Color="#F4511E"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ClassLevel3}" Color="#8E24AA"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ClassLevel4}" Color="#558B2F"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.ClassLevel5}" Color="#D81B60"/>
+
+  <!-- Unmatched bracket styling -->
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.UnmatchedBracketForeground}" Color="#FFFFFF"/>
+  <SolidColorBrush x:Key="{x:Static theming:RegexEditorThemeKeys.UnmatchedBracketBackground}" Color="#D32F2F"/>
+
+  <!-- Pen for wavy underline (squiggle) -->
+  <Pen x:Key="{x:Static theming:RegexEditorThemeKeys.ErrorUnderlinePen}" Thickness="1.5">
+    <Pen.Brush>
+      <SolidColorBrush Color="#FF3B30"/>
+    </Pen.Brush>
+  </Pen>
+</ResourceDictionary>

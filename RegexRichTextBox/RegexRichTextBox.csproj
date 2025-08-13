@@ -1,0 +1,48 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <Authors>Johann Dirry &lt;movgp0@gmail.com&gt;</Authors>
+        <EnableUnsafeBinaryFormatterSerialization>false</EnableUnsafeBinaryFormatterSerialization>
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <LangVersion>latest</LangVersion>
+        <Nullable>enable</Nullable>
+        <PackageId>RegexRichTextBox</PackageId>
+        <PlatformTarget>AnyCPU</PlatformTarget>
+        <TargetFramework>net9.0-windows</TargetFramework>
+        <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+        <UseWpf>true</UseWpf>
+        <RootNamespace>System.Windows.Controls</RootNamespace>
+    </PropertyGroup>
+    <PropertyGroup>
+        <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+        <AssemblyTitle>Regex RichTextBox</AssemblyTitle>
+        <Description>RichTextBox for WPF with Regex syntax coloring</Description>
+        <Product>Regex RichTextBox</Product>
+        <Copyright>Copyright © 2025</Copyright>
+        <NeutralLanguage>en-US</NeutralLanguage>
+        <AssemblyVersion>0.1</AssemblyVersion>
+        <FileVersion>0.1</FileVersion>
+        <InformationalVersion>0.1</InformationalVersion>
+    </PropertyGroup>
+    <ItemGroup>
+        <Using Include="ReactiveUI" />
+        <Using Include="ReactiveUI.SourceGenerators" />
+        <Using Include="System.Reactive" />
+        <Using Include="System.Reactive.Disposables" />
+        <Using Include="System.Reactive.Linq" />
+        <Using Include="ReactiveMarbles.ObservableEvents" />
+    </ItemGroup>
+    <ItemGroup>
+        <PackageReference Include="System.Reactive" Version="6.0.1" />
+        <PackageReference Include="ReactiveMarbles.ObservableEvents.SourceGenerator" Version="1.3.1" />
+        <PackageReference Include="ReactiveUI" Version="20.4.1" />
+        <PackageReference Include="ReactiveUI.WPF" Version="20.4.1" />
+        <PackageReference Include="ReactiveUI.SourceGenerators" Version="2.3.1">
+            <PrivateAssets>all</PrivateAssets>
+            <IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
+        </PackageReference>
+    </ItemGroup>
+    <ItemGroup>
+        <None Remove="*.DotSettings" />
+    </ItemGroup>
+</Project>
